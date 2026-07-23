@@ -1,0 +1,7 @@
+Coloque aqui as fotos reais (NASA/ESA/STScI, dominio publico) e as capturas do Stellarium.
+Sugestoes de nomes:
+  hubble_pilares.jpg        (Pilares da Criacao)
+  webb_campo_profundo.jpg   (primeiro campo profundo do JWST)
+  chandra_supernova.jpg     (remanescente de supernova)
+  ceu_santo_andre.png       (captura do Stellarium p/ a pagina 'O ceu perto de voce')
+  constelacoes.png          (captura de constelacoes p/ ilustrar o ceu noturno)
