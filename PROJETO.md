@@ -8,7 +8,7 @@ Cartilha de **divulgação científica** sobre **telescópios espaciais**, criad
 - **Título:** *Olhos no Universo*.
 
 ## O produto
-- Cartilha em **formato A5** (148 × 210 mm), ~15 páginas.
+- Cartilha em **formato A5** (148 × 210 mm), ~16 páginas.
 - Saída em **PDF** (leitura digital e impressão) gerada a partir de **HTML/CSS**.
 - Ilustrações **vetoriais próprias (SVG)**; espaços reservados para **fotos reais** de domínio público (NASA, ESA, STScI), sempre creditadas.
 - Identidade visual: o **espectro eletromagnético** como fio condutor — cada telescópio recebe a cor da faixa de luz que observa, com um marcador sobre uma barra de espectro.
