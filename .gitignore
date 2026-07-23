@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Arquivos temporários de edição
+src/cartilha_test.html
+
+# Scripts e PDFs de trabalho na raiz
+*.py
+/Olhos_no_Universo_prototipo.pdf
